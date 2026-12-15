@@ -1,0 +1,30 @@
+name: Problem report
+description: Report a problem in the repository or its documented behavior.
+title: "[Problem]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials, private data, or vulnerability details.
+        For security concerns, follow the instructions in SECURITY.md.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What is the problem?
+      description: Describe the repository content or behavior that needs attention.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can it be observed?
+      description: Include steps or a reference where applicable.
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Describe the expected result, if applicable.
+    validations:
+      required: false
