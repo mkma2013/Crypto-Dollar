@@ -1,0 +1,28 @@
+name: Proposal
+description: Suggest a project improvement or new direction.
+title: "[Proposal]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project is early-stage; proposals are for discussion and do not imply acceptance or a delivery commitment.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What need or problem would this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What are you proposing?
+      description: Explain the outcome you have in mind. Avoid assuming a particular implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: considerations
+    attributes:
+      label: Additional considerations
+      description: Add relevant context, alternatives, or risks.
+    validations:
+      required: false
